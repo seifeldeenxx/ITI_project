@@ -1,0 +1,62 @@
+HTML Summary
+
+HTML (HyperText Markup Language) is the standard language used to create web pages. It was invented by Tim Berners-Lee in 1989. It can be used with CSS and JavaScript (JS) to create better web pages.
+
+
+Uses of HTML:
+
+Build websites.
+
+Create the structure of web pages.
+
+Easy to learn and use.
+
+
+Most Important Elements:
+
+Headings
+
+Paragraphs
+
+Links
+
+Images
+
+Forms
+
+Tables
+
+
+Most Important Tags:
+
+<html>
+
+<head>
+
+<body>
+
+<title>
+
+<p>
+
+<q>
+
+<blockquote>
+
+<h1> to <h6>
+
+<img>
+
+<div>
+
+<span>
+
+<table>
+
+<ul>
+
+<ol>
+
+<form>
+
+<input>
