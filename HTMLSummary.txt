@@ -5,58 +5,58 @@ HTML (HyperText Markup Language) is the standard language used to create web pag
 
 Uses of HTML:
 
-Build websites.
+- Build websites.
 
-Create the structure of web pages.
+- Create the structure of web pages.
 
-Easy to learn and use.
+- Easy to learn and use.
 
 
 Most Important Elements:
 
-Headings
+- Headings
 
-Paragraphs
+- Paragraphs
 
-Links
+- Links
 
-Images
+- Images
 
-Forms
+- Forms
 
-Tables
+- Tables
 
 
 Most Important Tags:
 
-<html>
+- <html>
 
-<head>
+- <head>
 
-<body>
+- <body>
 
-<title>
+- <title>
 
-<p>
+- <p>
 
-<q>
+- <q>
 
-<blockquote>
+- <blockquote>
 
-<h1> to <h6>
+- <h1> to <h6>
 
-<img>
+- <img>
 
-<div>
+- <div>
 
-<span>
+- <span>
 
-<table>
+- <table>
 
-<ul>
+- <ul>
 
-<ol>
+- <ol>
 
-<form>
+- <form>
 
-<input>
+- <input>
