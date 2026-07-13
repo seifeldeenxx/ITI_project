@@ -1,0 +1,12 @@
+:root{
+    --main-color:red;
+    --text-color:blue;
+}
+.container{
+    background-color: var(--main-color);
+}
+.div p{
+    --colorr:green;
+    background-color: var(--colorr);
+    color: var(--text-color)
+}

@@ -1,0 +1,65 @@
+:root{
+    --main-color:rgb(19, 128, 237);
+    --secondary-color:rgb(28, 28, 121);
+}
+
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    max-width: 100%;
+    min-height:100vh;
+    background-color:var(--main-color);
+    background-image:url(/images/90595.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    overflow:auto;
+}
+header{
+    background: var(--main-color) url(/images/90595.jpg) fixed center/cover;
+}
+a{
+    color: rebeccapurple;
+}
+.profile-img{
+    width: 200px;
+    height: 200px;
+}
+.profile-info h1{
+    color: var(--secondary-color) ;
+}
+summary{
+    color: white;
+}
+h1,h2,h3{
+    color: var(--secondary-color) !important; /*T not be overrided*/
+}
+li{
+    color: aqua;
+}
+#contact > h2{
+color: var(--secondary-color);
+cursor: help;
+}
+p{
+    color: white;
+}
+.section p{
+    color: #000;
+}
+#paragraph{
+    --parag-color:rgb(113, 11, 153);
+    color: var(--parag-color);/*this will override bec in specifity id>class>tag*/
+    cursor: grab;
+} 
+a:hover{
+    color:yellow;
+    cursor: pointer;
+}
+footer{
+    color: var(--secondary-color);
+}

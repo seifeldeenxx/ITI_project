@@ -1,0 +1,18 @@
+.container{
+    background-color: blanchedalmond;
+}
+.child{
+    background-color: whitesmoke;
+}
+p::before {
+    content: "#";
+}
+.first{
+    color: antiquewhite;
+}
+.second{
+    color: blueviolet;
+}
+.third{
+    color: brown;
+}
