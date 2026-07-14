@@ -1,0 +1,18 @@
+:root{
+    --main-color:#81b1ce;
+    --secondary-color:#151269;
+}
+body{
+    background-color:var(--main-color);
+    background-position: center;
+}
+h1{
+    background-color: #3768a4;
+    color: var(--secondary-color);
+}
+div{
+    background-color: var(--secondary-color);
+}
+p{
+    color: white;
+}

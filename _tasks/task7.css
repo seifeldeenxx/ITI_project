@@ -1,0 +1,51 @@
+:root{
+    --main-color:#321E48 ;
+    --secondery-color:#4a6c88 ;
+    --thirdry-color:#65DCD5 ;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(110, 102, 130);
+}
+.card1{
+    background-color: var(--main-color);
+    width: 250px;
+    height: 20%;
+    margin: 40px auto;
+    padding: 30px;
+    border: 5px solid black;
+    border-radius: 1.5rem;
+    text-align: center;
+}
+img{
+    width:150px;
+    border-radius:40px ;
+}
+h2{
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--secondery-color);
+}
+.first{
+    color: var(--thirdry-color);
+}
+.second{
+    color:#9cd1c2;
+}
+button{
+    background-color: blueviolet;
+    color: white;
+    padding: 15px;
+    border: 3px initial black;
+    cursor: pointer;
+    box-shadow:3px 3px black;
+
+}
+button:hover{
+    background-color: gold;
+}

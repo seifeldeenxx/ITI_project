@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+}
+.container{
+    /*background-color: violet;*/
+    width:70%;
+    height:250px;
+    padding: 40px 60px;
+    margin: 40 auto;
+    text-align: center;
+    border: 3px dashed grey;
+    color:brown;
+}
+.container h3{
+    color: navy;
+    margin-top: 20px;
+}
+.container img{
+    width:30%;
+    margin-bottom:20px;
+    border-radius:50% ;
+}

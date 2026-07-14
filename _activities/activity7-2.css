@@ -1,0 +1,9 @@
+*{
+    margin: 0;
+}
+.container1{
+background-color: navy;
+width: 70%;
+height: 250px;
+margin:40px auto;
+}
