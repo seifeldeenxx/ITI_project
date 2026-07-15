@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.section1{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    transition: margin-left 1s ease 1s;
+}
+.section1:hover{
+margin-left: 50px;
+}

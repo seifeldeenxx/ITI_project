@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    direction: ltr;
+}
+.container{
+    height:500px;
+   background-color: rgb(6, 6, 90);
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.item{
+     /*background-color: blue;*/
+     text-align: center;
+     width: 25%;
+     padding: 20px;
+}
+.item img{
+    width: 70%;
+    border-radius: 50%;
+}
