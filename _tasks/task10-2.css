@@ -17,6 +17,19 @@ html{
     left: 0%;
     z-index: 10000;
 }
+.navbar .container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
 .nav-link-active {
     color: whitesmoke;
     text-decoration: none;
@@ -40,11 +53,18 @@ html{
 .btn-secondary{
     background-color: rgba(255, 255, 255, 0.186);
 }
+.btn-primary{
+    outline: none;
+    box-shadow: none;
+    border: none;
+}
 #home .button{
     display: flex;
     gap: 15px;
 }
-
+#home button:hover{
+    background-color: rgb(220, 96, 74);
+}
 #about{
     height: 70vh;
     background-color: rgb(193, 151, 100);
