@@ -55,8 +55,9 @@ button{
     color: white;
 }
 
-button:hover{
+button:hover {
     cursor: pointer;
+    background-color: yellow;
 }
 .About{
     background-color: rgb(227, 220, 220);
@@ -80,7 +81,7 @@ img{
     width:50%;
     height: 50vh;
    justify-content: center;
-   align-items: flex-start;
+   align-items: center;
    text-align: left;
 
 }
